@@ -1,13 +1,15 @@
-import { StyleSheet,View, Text } from 'react-native';
 import React from 'react';
+import { StatusBar } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import Home from './src/Home';
 
 const App = () => {
   return (
-    <View>
-      <Text >App</Text>
-    </View>
+    <SafeAreaProvider>
+      <StatusBar barStyle="dark-content" />
+      <Home />
+    </SafeAreaProvider>
   );
 };
 
 export default App;
-const styles =StyleSheet.create({})
